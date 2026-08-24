@@ -28,5 +28,5 @@ def index():
     namespaces = [ns.metadata.name for ns in ns_list.items]
     return render_template_string(TEMPLATE, namespaces=namespaces)
 
-if __name__ == "__main__"
+if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
