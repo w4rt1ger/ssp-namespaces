@@ -16,7 +16,7 @@ rules:
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRoleBinding
 metadata:
-  name: ns-viewer-rolebinding
+  name: ns-viewer-binding
 subjects:
   - kind: ServiceAccount
     name: ns-viewer
