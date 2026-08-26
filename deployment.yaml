@@ -20,6 +20,9 @@ spec:
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
+          envFrom:
+            - secretRef:
+                name: okta-secret
 ---
 apiVersion: v1
 kind: Service
